@@ -1,0 +1,21 @@
+review_id,product_id,product_name,category,reviewer,review_text,rating
+R001,P01,Sony WH-1000XM5 Headphones,Electronics,Arun Sharma,"Absolutely love these headphones! The noise cancellation is top notch and battery life lasts all day. Best purchase I made this year.",5
+R002,P01,Sony WH-1000XM5 Headphones,Electronics,Priya Nair,"Decent headphones but way overpriced for what you get. Ear cups feel cheap and the app crashes constantly on my Android.",2
+R003,P01,Sony WH-1000XM5 Headphones,Electronics,Rahul Gupta,"Pretty good overall. Sound quality is excellent but the noise cancellation is slightly weaker than my previous Bose pair.",3
+R004,P02,Instant Pot Duo 7-in-1,Kitchen,Meera Iyer,"This pressure cooker changed my life! I make dal, biryani, soups all in one pot. Saves so much time after a long workday.",5
+R005,P02,Instant Pot Duo 7-in-1,Kitchen,Vikram Patel,"Burned my curry twice in the first week. Complicated settings and the manual is useless. Returning it.",1
+R006,P02,Instant Pot Duo 7-in-1,Kitchen,Sneha Reddy,"Works as expected. Takes some getting used to but once you learn it, it is quite handy. Nothing groundbreaking though.",3
+R007,P03,Nike Air Zoom Pegasus 40,Footwear,Deepak Mehta,"These running shoes are incredible! Ran my first 10K in them with zero foot pain. Highly recommend for daily training.",5
+R008,P03,Nike Air Zoom Pegasus 40,Footwear,Kavita Joshi,"Shoes look great but they run very small. Ordered my usual size and my toes were cramped. Had to exchange for a half size up.",2
+R009,P03,Nike Air Zoom Pegasus 40,Footwear,Suresh Kumar,"Good cushioning for short runs. Nothing special for long distances. Gets uncomfortable after 8km. Decent value for the price.",3
+R010,P04,Kindle Paperwhite 11th Gen,Electronics,Ananya Singh,"Perfect for reading before bed. The warm light is so easy on the eyes and waterproof feature is great for reading in the bath.",5
+R011,P04,Kindle Paperwhite 11th Gen,Electronics,Rohit Verma,"Battery drains faster than advertised. Had to charge every 3 days not every 10 weeks. Disappointed with Amazon's false claims.",2
+R012,P04,Kindle Paperwhite 11th Gen,Electronics,Lakshmi Nambiar,"Solid ereader. Screen is clear and storage is enough for hundreds of books. Wish it had a better built-in dictionary though.",4
+R013,P05,Dyson V15 Detect Vacuum,Home,Tarun Bajaj,"This vacuum is a beast! Picks up pet hair, dust, everything. The laser that shows dust particles is genuinely mind-blowing.",5
+R014,P05,Dyson V15 Detect Vacuum,Home,Pooja Agarwal,"Way too expensive for a cordless vacuum. Battery lasts only 30 minutes on max mode which is not enough for my 3BHK flat.",2
+R015,P05,Dyson V15 Detect Vacuum,Home,Manish Shah,"Good suction power and the bin is easy to empty. A bit heavy for extended use but overall does the job well.",3
+R016,P06,The Alchemist by Paulo Coelho,Books,Divya Krishnan,"One of the most inspiring books I have ever read. Every page is filled with wisdom. Read it twice already and still find new meaning.",5
+R017,P06,The Alchemist by Paulo Coelho,Books,Sanjay Bhatt,"Extremely overrated. Vague philosophical statements that sound deep but mean nothing. Gave up halfway through.",1
+R018,P06,The Alchemist by Paulo Coelho,Books,Neha Tiwari,"Beautiful story with a simple message. A bit repetitive in places but the overall journey of Santiago is worth experiencing.",4
+R019,P07,Yoga By Adriene 30-Day Mat,Fitness,Ritu Malhotra,"Best yoga mat I have owned! Perfect thickness, non-slip grip even when sweaty, and easy to clean. Great for hot yoga sessions.",5
+R020,P07,Yoga By Adriene 30-Day Mat,Fitness,Ajay Nair,"The mat started peeling from the edges after just 2 months of regular use. Expected much better durability at this price point.",2

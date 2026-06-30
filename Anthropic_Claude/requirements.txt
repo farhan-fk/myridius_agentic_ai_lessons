@@ -1,0 +1,12 @@
+anthropic
+python-dotenv
+openai
+requests
+tavily-python
+Pillow
+pandas
+pdfplumber
+qrcode[pil]
+gradio
+chromadb
+sentence-transformers

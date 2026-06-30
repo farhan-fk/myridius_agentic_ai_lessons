@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather & Climate Quiz</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 800px;
+            width: 100%;
+            padding: 40px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 20px;
+        }
+        
+        .header h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .date {
+            color: #666;
+            font-size: 1.1em;
+            font-weight: 500;
+        }
+        
+        .weather-info {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            text-align: center;
+            font-size: 1.2em;
+        }
+        
+        .question {
+            margin-bottom: 35px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-left: 5px solid #667eea;
+            border-radius: 8px;
+        }
+        
+        .question-number {
+            color: #667eea;
+            font-weight: bold;
+            font-size: 1.1em;
+            margin-bottom: 10px;
+        }
+        
+        .question-text {
+            font-size: 1.1em;
+            color: #333;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+        
+        .options {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        
+        .option {
+            padding: 12px 15px;
+            background: white;
+            border: 2px solid #ddd;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 1em;
+        }
+        
+        .option:hover {
+            border-color: #667eea;
+            background: #f0f4ff;
+            transform: translateX(5px);
+        }
+        
+        .option-label {
+            font-weight: bold;
+            color: #667eea;
+            margin-right: 10px;
+        }
+        
+        .answers-section {
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 3px solid #667eea;
+        }
+        
+        .answers-title {
+            color: #667eea;
+            font-size: 1.5em;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        
+        .answer {
+            padding: 12px 15px;
+            margin-bottom: 10px;
+            background: #e8f4f8;
+            border-left: 4px solid #2ecc71;
+            border-radius: 6px;
+            color: #333;
+        }
+        
+        .answer-number {
+            font-weight: bold;
+            color: #667eea;
+            margin-right: 10px;
+        }
+        
+        .answer-text {
+            color: #2ecc71;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>☀️ Weather & Climate Quiz ☀️</h1>
+            <div class="date">June 12, 2026</div>
+        </div>
+        
+        <div class="weather-info">
+            <p>🌡️ Today's Temperature: <strong>30.9°C</strong> | High: <strong>32.4°C</strong> | Low: <strong>24.4°C</strong></p>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">Question 1:</div>
+            <div class="question-text">At today's temperature of approximately 31°C, which activity would be most comfortable in warm weather conditions?</div>
+            <div class="options">
+                <div class="option"><span class="option-label">A)</span> Ice skating</div>
+                <div class="option"><span class="option-label">B)</span> Swimming or water sports</div>
+                <div class="option"><span class="option-label">C)</span> Skiing in the mountains</div>
+                <div class="option"><span class="option-label">D)</span> Building a snowman</div>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">Question 2:</div>
+            <div class="question-text">When the temperature rises from today's low of 24.4°C to today's high of 32.4°C, what is the temperature increase?</div>
+            <div class="options">
+                <div class="option"><span class="option-label">A)</span> 6°C</div>
+                <div class="option"><span class="option-label">B)</span> 8°C</div>
+                <div class="option"><span class="option-label">C)</span> 10°C</div>
+                <div class="option"><span class="option-label">D)</span> 12°C</div>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">Question 3:</div>
+            <div class="question-text">At a temperature of 30.9°C, what type of weather phenomenon typically increases in frequency during warm days?</div>
+            <div class="options">
+                <div class="option"><span class="option-label">A)</span> Blizzards and snowstorms</div>
+                <div class="option"><span class="option-label">B)</span> Thunderstorms and convection</div>
+                <div class="option"><span class="option-label">C)</span> Frost formation</div>
+                <div class="option"><span class="option-label">D)</span> Hail precipitation</div>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">Question 4:</div>
+            <div class="question-text">Which factor contributes most to the daily temperature variation we're experiencing today (8°C difference between low and high)?</div>
+            <div class="options">
+                <div class="option"><span class="option-label">A)</span> Ocean currents</div>
+                <div class="option"><span class="option-label">B)</span> Solar radiation and Earth's rotation</div>
+                <div class="option"><span class="option-label">C)</span> Lunar cycles</div>
+                <div class="option"><span class="option-label">D)</span> Atmospheric pressure alone</div>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">Question 5:</div>
+            <div class="question-text">In warm climates with temperatures around 31°C year-round, which climate classification system would be used?</div>
+            <div class="options">
+                <div class="option"><span class="option-label">A)</span> Polar climate (E)</div>
+                <div class="option"><span class="option-label">B)</span> Temperate climate (C)</div>
+                <div class="option"><span class="option-label">C)</span> Tropical or Arid climate (A or B)</div>
+                <div class="option"><span class="option-label">D)</span> Mountain climate (H)</div>
+            </div>
+        </div>
+        
+        <div class="answers-section">
+            <div class="answers-title">📋 Answer Key:</div>
+            <div class="answer"><span class="answer-number">1.</span><span class="answer-text">B - Swimming or water sports</span> (Perfect activity for warm weather!)</div>
+            <div class="answer"><span class="answer-number">2.</span><span class="answer-text">B - 8°C</span> (32.4°C - 24.4°C = 8°C)</div>
+            <div class="answer"><span class="answer-number">3.</span><span class="answer-text">B - Thunderstorms and convection</span> (Warm air rises and creates instability)</div>
+            <div class="answer"><span class="answer-number">4.</span><span class="answer-text">B - Solar radiation and Earth's rotation</span> (Direct sunlight heats during day, cools at night)</div>
+            <div class="answer"><span class="answer-number">5.</span><span class="answer-text">C - Tropical or Arid climate (A or B)</span> (The Köppen-Geiger climate classification)</div>
+        </div>
+    </div>
+</body>
+</html>
