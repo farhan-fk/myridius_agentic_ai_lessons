@@ -75,7 +75,7 @@ image_data = [
 
 if image_data:
     image_base64 = image_data[0]
-    with open("exl_claude_prompted.png", "wb") as f:
+    with open("myridius_claude_prompted.png", "wb") as f:
         f.write(base64.b64decode(image_base64))
     print("Image saved as: maersk_claude_prompted.png")
 else:

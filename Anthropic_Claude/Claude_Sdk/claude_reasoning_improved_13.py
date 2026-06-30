@@ -107,7 +107,7 @@ for block in response.content:
         print(block.text)
 
 # ── Save full analysis to file ─────────────────────────────────────────────
-output_file = f"exl_claims_analysis_{today_str.replace('-', '')}.txt"
+output_file = f"myridius_claims_analysis_{today_str.replace('-', '')}.txt"
 with open(output_file, "w", encoding="utf-8") as f:
     f.write(f"EXL Services — Claims Denial Analysis — Claude Extended Thinking\n")
     f.write(f"Date: {today_str} | Deadline: {client_deadline}\n")
